@@ -13,7 +13,7 @@ Hay que considerar que tenemos un fichero con 30 preguntas y que en el programa 
 
 Por otro lado se ha podido observar en la imagen la existencia de otra función llamada "preguntas".
 
-**FUNCION PREGUNTAS**
+# **FUNCION PREGUNTAS**
 
 
 
