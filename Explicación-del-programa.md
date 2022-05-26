@@ -8,15 +8,17 @@ Lo primero que el usuario se encontrar es el menú de inicio, el cual como se ve
     
 ![Menu](https://user-images.githubusercontent.com/100775776/170533996-f04fdf47-2f9e-4ef5-ad61-901d734468ac.jpg)  
   
-En configuración, saldrá una serie de opciones para cambiar el color de la interfaz. En nuestro caso escogeremos el amarillo.  
+En configuración, saldrá una serie de opciones para cambiar el color de la interfaz, entre las opciones blanco, amarillo, verde y rojo. En nuestro caso escogeremos el amarillo.  
   
 ![seleccion de color](https://user-images.githubusercontent.com/100775776/170534133-4bfbf53d-906a-4a8c-afe1-02f7aa88e57b.jpg)  
   
-Ahora iniciamos partida y nos saldrá la trama de la historia.  
+Ahora iniciamos partida al momento de elegir la opción 1 y nos saldrá el contexto en el que el jugador está envuelto.  
 
 ![Trama](https://user-images.githubusercontent.com/100775776/170534199-c7120639-9790-4639-80b7-2c6b5f753254.jpg)  
   
-Tras ingresar nuestra edad, el juego nos solicitará el número de jugadores y si son nuevos o antiguos. Para mostrar el funcionamiento seleccionaremos un usuario nuevo y un usuario antiguo. Jugarán 2 jugadores. En el caso del jugador antiguo, el juego nos dará la bienvenida y nos dirá su última puntuación. Tras esto, hay que seleccionar lo larga que queremos que sea la partida si corta, media o larga.  
+Tras ingresar nuestra edad, el juego nos solicitará el número de jugadores y si son nuevos o antiguos. Para mostrar el funcionamiento seleccionaremos un usuario nuevo y un usuario antiguo, es decir,  jugarán 2 jugadores.  
+En el caso del jugador antiguo, el juego nos dará la bienvenida y nos dirá su última puntuación y en el caso del jugador nuevo, procede a pedir una serie de datos como nombre, apellido, correo...  
+Tras esto, hay que seleccionar lo larga que queremos que sea la partida si corta, media o larga. El programa especifica las preguntas que hay en cada caso.  
   
 ![jugadores](https://user-images.githubusercontent.com/100775776/170534261-4a692251-6502-453b-aeb6-091b1137d90a.jpg)  
   
