@@ -39,10 +39,21 @@ El código sería así:
 Y el usuario lo vería así:
 
 (Si existe el usuario antiguo)
+
+
 ![image](https://user-images.githubusercontent.com/100863741/170463496-53f916ad-52cc-4fb8-8ff5-2a5c0735a5c2.png)
 
+
+
+
 (Si no existe el usuario)
+
+
+
 ![image](https://user-images.githubusercontent.com/100863741/170463682-b75f61e3-ee5e-4383-8e63-eff35bb9f23a.png)
 
 Finalmente, si el usuario es nuevo, simplemente tiene que rellenar sus datos. El usuario lo vería así:
+
+
+
 ![image](https://user-images.githubusercontent.com/100863741/170464679-ebd15722-dbbe-4f80-ac47-c29ab8225576.png)
