@@ -9,7 +9,9 @@ La lectura y almacenamiento de las preguntas del fichero:
 
 ![image](https://user-images.githubusercontent.com/100997552/170477196-f7132c21-b875-43ea-9b61-82ee92bf00f9.png)
 
-Estas preguntas ya se pueden imprimir por pantalla con %s en los printf, pero además al almacenar las preguntas en un vector de estructuras de cadenas de caracteres tenemos asociado un numero a cada conjunto de preguntas, opciones y respuestas. Esto ultimo nos permite crear una función de preguntas generadas aleatoriamente (gracias también a la creación de un vector de números aleatorios).La idea de que las preguntas aparezcan en pantalla aleatoriamente es que cada partida se sienta distinta.
+Estas preguntas ya se pueden imprimir por pantalla con %s en los printf, pero además al almacenar las preguntas en un vector de estructuras de cadenas de caracteres tenemos asociado un numero a cada conjunto de preguntas, opciones y respuestas. Esto ultimo nos permite crear una función de preguntas generadas aleatoriamente (gracias también a la creación de un vector de números aleatorios).
+
+La idea de que las preguntas aparezcan en pantalla aleatoriamente es que cada partida se sienta distinta.
 
 ![image](https://user-images.githubusercontent.com/100997552/170478828-090e1cc4-4631-4dd0-b461-a107f34a24b9.png)
 
@@ -22,8 +24,10 @@ La función pide dentro del código unos limites a y b para generar numero aleat
 # **FUNCION PREGUNTA**
 
 Esta función no llega aparecer en el "main" como tal, lo hace únicamente en el dentro de la función "preguntasrandom".
+
 El objetivo de la función es reconocer (considerando la respuesta correcta que le hayamos dado de inicio) si los usuarios han dado una respuesta correcta o errónea, y en base a eso dar puntos a los usuarios que acierten.
-La función también se encarga mostrar tras cada pregunta los puntos de cada usuario y pide el permiso para continuar y así limpiar la consola del programa mediante el system("cls").
+
+La función también se encarga de mostrar tras cada pregunta los puntos de cada usuario y pide el permiso para continuar y así limpiar la consola del programa mediante el system("cls").
 
 ![image](https://user-images.githubusercontent.com/100997552/170481096-120f05e1-a57f-46cf-9fe4-9b72919bc553.png)
 
